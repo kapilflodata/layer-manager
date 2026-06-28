@@ -9,6 +9,7 @@ const links = [
   { href: '/register', label: 'Register' },
   { href: '/projects', label: 'Projects' },
   { href: '/layers', label: 'Layers' },
+  { href: '/map', label: 'Map' },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
